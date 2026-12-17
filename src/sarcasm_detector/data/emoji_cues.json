@@ -1,0 +1,34 @@
+{
+  "🙄": {
+    "type": "sarcastic",
+    "weight": 0.4
+  },
+  "😒": {
+    "type": "sarcastic",
+    "weight": 0.4
+  },
+  "🙃": {
+    "type": "sarcastic",
+    "weight": 0.4
+  },
+  "😏": {
+    "type": "sarcastic",
+    "weight": 0.4
+  },
+  "😑": {
+    "type": "sarcastic",
+    "weight": 0.4
+  },
+  "😂": {
+    "type": "laughing",
+    "weight": 0.15
+  },
+  "🤣": {
+    "type": "laughing",
+    "weight": 0.15
+  },
+  "😅": {
+    "type": "laughing",
+    "weight": 0.15
+  }
+}

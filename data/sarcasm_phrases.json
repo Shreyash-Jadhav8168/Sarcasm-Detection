@@ -1,0 +1,80 @@
+[
+  {
+    "id": "P01",
+    "pattern": "(?:/s|#sarcasm\\b|#sarcastic\\b|#not\\b|\\bjk\\b)\\s*$",
+    "weight": 0.9,
+    "explanation": "Explicit sarcasm tag"
+  },
+  {
+    "id": "P02",
+    "pattern": "\\b(?:oh\\s+(?:great|wonderful|perfect|fantastic|joy)|gee[\\s,]+thanks|thanks\\s+a\\s+lot|big\\s+surprise|what\\s+a\\s+surprise|just\\s+what\\s+i\\s+needed|yeah\\s+right|sure\\s+because|as\\s+if|tell\\s+me\\s+more|nice\\s+going|way\\s+to\\s+go|good\\s+job(?:\\s+genius)?)\\b",
+    "weight": 0.35,
+    "explanation": "Stock sarcastic opener"
+  },
+  {
+    "id": "P03",
+    "pattern": "\\bi\\s+(?:just\\s+)?(?:love|adore)\\s+(?:it\\s+)?(?:when|how|being|waiting|working|living|dealing)\\b",
+    "weight": 0.35,
+    "explanation": "Love phrase with likely negative situation"
+  },
+  {
+    "id": "P04",
+    "pattern": "\\b(?:best\\s+\\w+\\s+ever|(?:absolutely|totally|literally)\\s+\\w+|couldn.t\\s+be\\s+happier|can.t\\s+wait)\\b",
+    "weight": 0.15,
+    "explanation": "Hyperbolic positive"
+  },
+  {
+    "id": "P05",
+    "pattern": "[\ud83d\ude44\ud83d\ude12\ud83d\ude43\ud83d\ude0f\ud83d\ude11]",
+    "weight": 0.4,
+    "explanation": "Sarcastic emoji"
+  },
+  {
+    "id": "P06",
+    "pattern": "[\ud83d\ude02\ud83e\udd23\ud83d\ude05]",
+    "weight": 0.15,
+    "explanation": "Laughing emoji with negative text"
+  },
+  {
+    "id": "P07",
+    "pattern": "[\\\"\\'][^\\\"\\']*(?:great|helpful|wonderful|perfect|nice)[^\\\"\\']*[\\\"\\']",
+    "weight": 0.25,
+    "explanation": "Scare quotes around praise"
+  },
+  {
+    "id": "P08",
+    "pattern": "\\b(?:great|good|wonderful|perfect|sounds\\s+great)\\b[^.!?\\n]*\\.\\.\\.\\s*$",
+    "weight": 0.1,
+    "explanation": "Ellipsis after positive statement"
+  },
+  {
+    "id": "P09",
+    "pattern": "(?:\\?!|!\\?|!{2,}|\\?!+)",
+    "weight": 0.1,
+    "explanation": "Repeated terminal punctuation"
+  },
+  {
+    "id": "P10",
+    "pattern": "\\b(?:so{3,}|gree{2,}at|yaa+y)\\b",
+    "weight": 0.15,
+    "explanation": "Elongated positive word"
+  },
+  {
+    "id": "P11",
+    "pattern": "\\b(?:thanks|great|good|much|love|wonderful)\\b",
+    "weight": 0.1,
+    "explanation": "All caps positive emphasis"
+  },
+  {
+    "id": "P12",
+    "pattern": "\\b(?:oh\\s+really|who\\s+would\\s+have\\s+thought|you\\s+don.t\\s+say|shocking)\\b",
+    "weight": 0.2,
+    "explanation": "Rhetorical question opener"
+  },
+  {
+    "id": "P13",
+    "pattern": "^\\s*(?:great|fine|wonderful|perfect|fantastic)[.!]?\\s*$",
+    "weight": 0.1,
+    "explanation": "Short flat positive"
+  }
+]

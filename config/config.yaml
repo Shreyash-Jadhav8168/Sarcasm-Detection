@@ -1,0 +1,21 @@
+weights: {S01: 0.55, S02: 0.20, S03: 0.10, D01: 0.20, D02: 0.30, D03: 0.15, D04: 0.20, D05: 0.36}
+thresholds: {sarcastic: 0.55, possible: 0.40}
+negation_window: 3
+intensifier_window: 2
+alpha: 15
+context_depth: 3
+context_decay: [1.0, 0.6, 0.3]
+enabled: {semantic: true, pragmatic: true, discourse: true}
+
+emphasis: {all_caps: 0.733, exclamation: 0.292, max_exclamations: 4}
+pattern_weights: {P02: 0.55, P03: 0.55}
+sentiment_labels: {positive: 0.05, negative: -0.05}
+semantic_thresholds: {positive_compound: 0.30, strong_valence: 2.5, clause_compound: 0.30}
+scoring: {negative_gate_multiplier: 0.60, explicit_tag_minimum: 0.90, three_layer_confidence_bonus: 0.05, intended_flip_factor: -0.80}
+negation_flip_factor: -0.74
+intensifier_scale_cap: 2.0
+short_reply_max_words: 3
+same_speaker_context_factor: 0.5
+round_digits: 3
+confidence_cap: 0.99
+possible_confidence_bonus: 0.05

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "sarcasm-detector"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6"]
+[project.optional-dependencies]
+test = ["pytest>=7"]
+[project.scripts]
+sarcasm-detector = "sarcasm_detector.cli:main"
+sarcasm-detector-web = "sarcasm_detector.web:main"
+[tool.setuptools]
+package-dir = {"" = "src"}
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.setuptools.package-data]
+sarcasm_detector = ["data/*", "config/*", "web/*"]

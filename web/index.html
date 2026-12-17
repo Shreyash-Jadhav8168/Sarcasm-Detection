@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f7fb">
+<title>Sarcasm Studio</title>
+<style>
+:root{color-scheme:light;--ink:#172437;--muted:#64748b;--line:#e2e8f0;--paper:#fff;--bg:#f5f7fb;--blue:#365cf5;--blue-dark:#2746ca;--mint:#e9f8f2;--green:#15815c;--rose:#fff0ef;--red:#bd463d;--amber:#fff6df;--gold:#a16c05;--shadow:0 18px 48px rgba(32,52,88,.08)}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 88% 0,#e8edff 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,textarea{font:inherit}.shell{max-width:1120px;margin:auto;padding:28px 24px 56px}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:42px}.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:-.03em}.mark{display:grid;place-items:center;width:39px;height:39px;border-radius:13px;background:var(--blue);color:#fff;font-size:21px;box-shadow:0 8px 20px #365cf53b}.local{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px}.dot{width:8px;height:8px;border-radius:50%;background:#31a777;box-shadow:0 0 0 4px #31a7771c}.intro{max-width:690px;margin-bottom:26px}.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);font-weight:800}.intro h1{font-size:clamp(32px,5vw,48px);line-height:1.08;letter-spacing:-.055em;margin:10px 0 12px}.intro p{margin:0;color:var(--muted);font-size:16px}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(330px,.88fr);gap:20px;align-items:start}.card{background:var(--paper);border:1px solid #e9edf5;border-radius:20px;box-shadow:var(--shadow)}.composer{padding:24px}.card-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.card-head h2{font-size:16px;margin:0;letter-spacing:-.02em}.subtle{color:var(--muted);font-size:12px}.field-label{display:flex;justify-content:space-between;align-items:center;margin:14px 0 8px;font-size:13px;font-weight:700}.field-label small{font-weight:450;color:var(--muted)}textarea{display:block;width:100%;resize:vertical;border:1px solid var(--line);border-radius:12px;padding:13px 14px;color:var(--ink);outline:none;background:#fcfdff;transition:border .15s,box-shadow .15s}textarea:focus{border-color:#91a4ff;box-shadow:0 0 0 3px #365cf51b;background:white}#text{min-height:178px;font-size:15px;line-height:1.6}#context{min-height:91px;font-size:13px;line-height:1.55}.examples{display:flex;flex-wrap:wrap;gap:8px;margin:11px 0 3px}.chip{border:1px solid var(--line);background:white;color:#52627a;border-radius:999px;padding:6px 10px;font-size:11px;cursor:pointer;transition:.15s}.chip:hover{border-color:#aab9ff;color:var(--blue);background:#f7f8ff}.actions{display:flex;align-items:center;gap:12px;margin-top:18px}.primary{border:0;border-radius:11px;background:var(--blue);color:white;font-weight:750;padding:11px 17px;cursor:pointer;box-shadow:0 7px 17px #365cf52b;transition:.15s}.primary:hover{background:var(--blue-dark);transform:translateY(-1px)}.primary:disabled{opacity:.65;cursor:wait;transform:none}.clear{border:0;background:transparent;color:var(--muted);padding:8px;cursor:pointer}.hint{margin-left:auto;color:#94a0b2;font-size:11px}.results{padding:22px;min-height:480px}.empty{min-height:430px;display:grid;place-items:center;text-align:center;color:var(--muted);padding:25px}.empty-icon{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 14px;background:#f1f4ff;color:var(--blue);border-radius:17px;font-size:25px}.empty h3{margin:0 0 6px;color:var(--ink);font-size:16px}.empty p{margin:0;max-width:270px;font-size:13px}.result-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;padding-bottom:17px;border-bottom:1px solid var(--line)}.result-top h2{margin:0 0 4px;font-size:16px}.status{border-radius:999px;padding:5px 9px;font-size:11px;font-weight:800;white-space:nowrap}.status.sarcastic{color:var(--red);background:var(--rose)}.status.possibly_sarcastic{color:var(--gold);background:var(--amber)}.status.not_sarcastic{color:var(--green);background:var(--mint)}.score-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.metric{border:1px solid var(--line);border-radius:13px;padding:13px;background:#fcfdff}.metric-label{font-size:11px;color:var(--muted);margin-bottom:4px}.metric-value{font-size:17px;font-weight:780;letter-spacing:-.03em}.metric-value small{font-size:11px;font-weight:600;color:var(--muted)}.scorebar{height:6px;background:#edf0f7;border-radius:10px;margin-top:9px;overflow:hidden}.scorefill{height:100%;background:linear-gradient(90deg,#7b8cff,var(--blue));border-radius:10px}.section-title{font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:#738198;font-weight:800;margin:20px 0 9px}.quote{padding:12px 13px;border-radius:12px;background:#f7f8fc;border:1px solid #edf0f5;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}.sentiment-pair{display:grid;grid-template-columns:1fr 1fr;gap:9px}.mini{padding:10px 11px;border:1px solid var(--line);border-radius:11px}.mini b{display:block;font-size:12px}.mini span{font-size:12px;color:var(--muted)}.evidence{display:grid;gap:8px}.evidence-item{padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:#fff}.evidence-top{display:flex;align-items:center;gap:8px;margin-bottom:4px}.rule{font:750 10px ui-monospace,SFMono-Regular,Consolas,monospace;color:#4f5fd7;background:#f0f2ff;padding:3px 6px;border-radius:5px}.layer{font-size:10px;color:var(--muted);text-transform:capitalize}.weight{margin-left:auto;color:#68758c;font-size:10px;font-variant-numeric:tabular-nums}.evidence-item p{font-size:12px;margin:0;color:#526078}.evidence-item blockquote{margin:7px 0 0;padding-left:9px;border-left:2px solid #aebaff;color:#26334b;font-size:12px}.details{margin-top:15px;border-top:1px solid var(--line);padding-top:12px}.details summary{cursor:pointer;color:#54627a;font-size:12px;font-weight:700}.token-list{display:grid;gap:5px;margin-top:10px}.token{display:grid;grid-template-columns:1fr auto;gap:8px;font:11px ui-monospace,SFMono-Regular,Consolas,monospace;padding:6px 8px;background:#f8f9fc;border-radius:7px}.token span:last-child{color:var(--muted);text-align:right}.footer{margin-top:20px;color:#91a0b2;font-size:11px;text-align:center}.error{margin-top:12px;padding:10px 12px;border:1px solid #ffd2ce;background:#fff5f4;border-radius:10px;color:#aa3b34;font-size:12px}.hidden{display:none!important}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.results{min-height:300px}.empty{min-height:270px}.topbar{margin-bottom:30px}}@media(max-width:520px){.shell{padding:18px 14px 34px}.local span:last-child{display:none}.composer,.results{padding:17px;border-radius:16px}.intro p{font-size:14px}.hint{display:none}.score-row{gap:7px}.metric{padding:10px}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar"><div class="brand"><div class="mark" aria-hidden="true">〽</div><span>Sarcasm Studio</span></div><div class="local"><i class="dot" aria-hidden="true"></i><span>Runs locally on your machine</span></div></header>
+  <section class="intro"><div class="eyebrow">Explainable text analysis</div><h1>Read between<br>the lines.</h1><p>Try any text and see its literal sentiment, sarcasm estimate, and the cues behind the result.</p></section>
+  <main class="layout">
+    <section class="card composer" aria-labelledby="input-title">
+      <div class="card-head"><h2 id="input-title">Your text</h2><span class="subtle">English</span></div>
+      <label class="field-label" for="text">Message <small id="char-count">0 characters</small></label>
+      <textarea id="text" maxlength="10000" placeholder="Paste a message to analyze…" spellcheck="true"></textarea>
+      <div class="examples" aria-label="Example messages">
+        <button class="chip" data-example="Oh great, another Monday meeting.">Subtle sarcasm</button>
+        <button class="chip" data-example="I love this phone, it works great.">Sincere praise</button>
+        <button class="chip" data-example="Best day ever /s">Explicit tag</button>
+      </div>
+      <label class="field-label" for="context">Previous messages <small>optional · one per line, oldest first</small></label>
+      <textarea id="context" placeholder="Your flight has been cancelled." spellcheck="false"></textarea>
+      <div id="error" class="error hidden" role="alert"></div>
+      <div class="actions"><button class="primary" id="analyze">Analyze text <span aria-hidden="true">→</span></button><button class="clear" id="clear">Clear</button><span class="hint">Rule-based · no AI model</span></div>
+    </section>
+    <section class="card results" aria-live="polite" aria-busy="false" id="results">
+      <div class="empty" id="empty"><div><div class="empty-icon" aria-hidden="true">✳</div><h3>Your readout will appear here</h3><p>Enter a message or choose an example to see how the rules interpret it.</p></div></div>
+      <div id="output" class="hidden"></div>
+    </section>
+  </main>
+  <footer class="footer">A transparent heuristic estimate, not a definitive reading of intent.</footer>
+</div>
+<script>
+const textInput=document.querySelector('#text');
+const contextInput=document.querySelector('#context');
+const button=document.querySelector('#analyze');
+const clearButton=document.querySelector('#clear');
+const errorBox=document.querySelector('#error');
+const results=document.querySelector('#results');
+const output=document.querySelector('#output');
+const empty=document.querySelector('#empty');
+const count=document.querySelector('#char-count');
+textInput.addEventListener('input',()=>count.textContent=`${textInput.value.length} characters`);
+document.querySelectorAll('[data-example]').forEach(chip=>chip.addEventListener('click',()=>{textInput.value=chip.dataset.example;textInput.dispatchEvent(new Event('input'));textInput.focus()}));
+clearButton.addEventListener('click',()=>{textInput.value='';contextInput.value='';textInput.dispatchEvent(new Event('input'));errorBox.classList.add('hidden');output.classList.add('hidden');empty.classList.remove('hidden');textInput.focus()});
+button.addEventListener('click',analyze);
+textInput.addEventListener('keydown',event=>{if((event.ctrlKey||event.metaKey)&&event.key==='Enter')analyze()});
+function node(tag,className,text){const element=document.createElement(tag);if(className)element.className=className;if(text!==undefined)element.textContent=text;return element}
+function analyze(){
+  errorBox.classList.add('hidden');button.disabled=true;button.textContent='Analyzing…';results.setAttribute('aria-busy','true');
+  const context=contextInput.value.split(/\r?\n/).map(line=>line.trim()).filter(Boolean);
+  fetch('/api/analyze',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:textInput.value,context})})
+    .then(async response=>{const payload=await response.json();if(!response.ok)throw new Error(payload.error||'Request failed.');return payload})
+    .then(render).catch(error=>{errorBox.textContent=error.message;errorBox.classList.remove('hidden')})
+    .finally(()=>{button.disabled=false;button.innerHTML='Analyze text <span aria-hidden="true">→</span>';results.setAttribute('aria-busy','false')});
+}
+function render(data){
+  output.replaceChildren();empty.classList.add('hidden');output.classList.remove('hidden');
+  const sar=data.sarcasm, lit=data.literal_sentiment, intended=data.intended_sentiment;
+  const header=node('div','result-top');const titleWrap=node('div');titleWrap.append(node('h2','', 'Analysis complete'),node('div','subtle',`${sar.evidence_count} evidence item${sar.evidence_count===1?'':'s'} · ${sar.layers_agreeing} layer${sar.layers_agreeing===1?'':'s'} agree`));header.append(titleWrap,node('span',`status ${sar.label}`,sar.label.replace('_',' ')));output.append(header);
+  const scoreRow=node('div','score-row');const scoreMetric=node('div','metric');scoreMetric.append(node('div','metric-label','Sarcasm score'),node('div','metric-value',`${Math.round(sar.score*100)}% `));const bar=node('div','scorebar');const fill=node('div','scorefill');fill.style.width=`${Math.max(0,Math.min(100,sar.score*100))}%`;bar.append(fill);scoreMetric.append(bar);const conf=node('div','metric');conf.append(node('div','metric-label','Label confidence'),node('div','metric-value',`${Math.round(sar.confidence*100)}%`));scoreRow.append(scoreMetric,conf);output.append(scoreRow);
+  output.append(node('div','section-title','Text analyzed'),node('div','quote',data.text||'(empty input)'));
+  output.append(node('div','section-title','Sentiment'));const pair=node('div','sentiment-pair');const literal=node('div','mini');literal.append(node('b','',`Literal · ${lit.label}`),node('span','',`Compound ${lit.compound.toFixed(3)}`));const intendedCard=node('div','mini');intendedCard.append(node('b','',`Intended · ${intended.label}`),node('span','',`Compound ${intended.compound.toFixed(3)}${intended.uncertain?' · uncertain':''}`));pair.append(literal,intendedCard);output.append(pair);
+  output.append(node('div','section-title','Evidence'));const list=node('div','evidence');if(!data.evidence.length)list.append(node('div','subtle','No sarcasm cues matched.'));for(const item of data.evidence){const card=node('article','evidence-item');const top=node('div','evidence-top');top.append(node('span','rule',item.rule_id),node('span','layer',item.layer),node('span','weight',`weight ${item.weight.toFixed(2)}`));card.append(top,node('p','',item.explanation));if(item.span)card.append(node('blockquote','',item.span));list.append(card)}output.append(list);
+  const details=node('details','details');details.append(node('summary','',`Token sentiment · ${lit.token_contributions.length} scored token${lit.token_contributions.length===1?'':'s'}`));const tokenList=node('div','token-list');for(const item of lit.token_contributions){const row=node('div','token');row.append(node('span','',item.token),node('span','',`${item.adjusted.toFixed(2)}${item.modifiers.length?' · '+item.modifiers.join(', '):''}`));tokenList.append(row)}if(!lit.token_contributions.length)tokenList.append(node('div','subtle','No lexicon words found.'));details.append(tokenList);output.append(details);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,382 @@
+waiting
+waited
+waiting room
+long wait
+unreasonable wait
+delay
+delayed
+traffic
+traffic jam
+rush hour
+road closure
+roadwork
+monday
+monday morning
+homework
+exam week
+deadline
+last-minute deadline
+cancelled
+cancellation
+crash
+crashed
+bug
+software bug
+outage
+power outage
+internet outage
+broken
+stuck
+got stuck
+ignored
+being ignored
+fired
+flat tire
+rain
+heavy rain
+storm
+snowstorm
+flood
+heat wave
+queue
+long queue
+spam
+overtime
+weekend overtime
+no wifi
+lost my
+lost package
+missing package
+another meeting
+meeting cancelled
+sick
+called in sick
+failed
+failure
+late
+running late
+missed train
+missed flight
+flight cancelled
+train cancelled
+flight delayed
+email ignored
+interruption
+rejection
+illness
+accident
+car accident
+road accident
+traffic accident
+hospital visit
+waiting list
+lost luggage
+lost wallet
+lost keys
+forgot password
+locked account
+account locked
+system failure
+server down
+server crash
+computer froze
+frozen computer
+app froze
+app crash
+app crashed
+printer jam
+paper jam
+empty printer
+low battery
+dead battery
+flat battery
+broken screen
+cracked screen
+water damage
+power cut
+blackout
+construction noise
+noisy neighbors
+neighbor noise
+leaky roof
+water leak
+pipe burst
+burst pipe
+plumbing issue
+heating failure
+no heating
+no air conditioning
+broken elevator
+stuck elevator
+missed appointment
+appointment cancelled
+appointment delayed
+long commute
+missed bus
+bus delayed
+train delay
+flight delay
+road detour
+wrong address
+wrong delivery
+delivery delayed
+late delivery
+return rejected
+refund denied
+price increase
+unexpected fee
+hidden fee
+overbooked hotel
+hotel cancelled
+room unavailable
+reservation lost
+reservation cancelled
+long checkout
+long line
+slow service
+rude customer
+angry customer
+customer complaint
+work emergency
+extra shift
+shift cancelled
+shift changed
+pay cut
+paycheck delayed
+rent increase
+rent overdue
+bill overdue
+payment declined
+card declined
+bank error
+account frozen
+identity theft
+data breach
+security alert
+forgotten key
+locked out
+missed deadline
+work deadline
+urgent deadline
+project delayed
+project cancelled
+launch delayed
+release broken
+failed update
+failed install
+installation failed
+network down
+connection lost
+weak signal
+no signal
+wifi down
+router broken
+water shutoff
+water shortage
+food shortage
+empty shelves
+sold out
+stock unavailable
+wrong order
+order missing
+order delayed
+package stolen
+package damaged
+lost shipment
+customs delay
+airport security
+long security line
+missed connection
+canceled connection
+flight diverted
+flight overbooked
+seat reassigned
+luggage delayed
+luggage missing
+bad weather
+severe weather
+weather warning
+icy roads
+road flooded
+car breakdown
+engine failure
+flat wheel
+parking ticket
+car towed
+parking unavailable
+road blocked
+construction delay
+school closed
+class cancelled
+class delayed
+extra homework
+failed exam
+exam postponed
+lost notes
+forgot assignment
+late submission
+broken appliance
+fridge broken
+oven broken
+washing machine broken
+dishwasher broken
+leaking faucet
+water not working
+no hot water
+internet unavailable
+phone dead
+phone lost
+phone stolen
+screen cracked
+headphones broken
+software incompatibility
+compatibility issue
+login failure
+forgot login
+password reset
+verification failed
+service unavailable
+website down
+website broken
+page not loading
+payment failed
+transaction failed
+file corrupted
+file deleted
+backup missing
+storage full
+memory full
+hard drive failure
+computer broken
+laptop crashed
+laptop broken
+slow computer
+slow download
+upload failed
+meeting ran late
+meeting moved up
+meeting moved
+another call
+unexpected call
+early meeting
+late meeting
+calendar conflict
+double booked
+schedule conflict
+plan cancelled
+plans changed
+plans fell through
+left waiting
+stood up
+missed call
+voicemail ignored
+message ignored
+no response
+unanswered email
+unanswered message
+wrong number
+miscommunication
+conflicting instructions
+unclear instructions
+extra paperwork
+paperwork delay
+form rejected
+application denied
+claim denied
+insurance denied
+warranty expired
+warranty denied
+repair delayed
+repair failed
+broken promise
+missed opportunity
+bad news
+unexpected bad news
+unwanted surprise
+additional charge
+late fee
+overdraft fee
+subscription renewed
+subscription cancelled
+service discontinued
+item defective
+product defective
+wrong item
+item damaged
+item returned
+return delayed
+refund delayed
+refund missing
+short staffed
+understaffed
+underpaid
+overworked
+burnout
+no break
+missed break
+long shift
+night shift
+early shift
+shift extended
+workload increased
+extra workload
+staff shortage
+team conflict
+work conflict
+unplanned task
+urgent task
+last-minute change
+unexpected change
+policy change
+rule change
+system maintenance
+scheduled maintenance
+maintenance outage
+service interruption
+service outage
+network interruption
+signal dropped
+call dropped
+video froze
+audio failed
+microphone broken
+camera broken
+presentation failed
+slides missing
+meeting link broken
+wrong meeting link
+forgot attachment
+attachment missing
+wrong attachment
+report rejected
+report missing
+report delayed
+project blocked
+build failed
+pipeline failed
+merge conflict
+code broken
+test failure
+tests failing
+production issue
+production outage
+rollback required
+deployment failed
+release rolled back
+hotfix needed
+security vulnerability
+critical bug
+regression bug
+unexpected error
+fatal error
+error message
+access denied
+permission denied
+locked file
+corrupted file
+missing file
+lost document
+document deleted
+unsaved changes
+work lost
+progress lost

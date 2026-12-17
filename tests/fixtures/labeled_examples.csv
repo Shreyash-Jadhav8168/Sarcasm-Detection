@@ -1,0 +1,151 @@
+text,context,sarcasm,sentiment
+"I love this phone, it works great.",,not_sarcastic,positive
+"Oh great, another Monday meeting.",,sarcastic,positive
+This is not good.,,not_sarcastic,negative
+This is very good.,,not_sarcastic,positive
+This is slightly good.,,not_sarcastic,positive
+"Yeah right, like that will work. 🙄",,sarcastic,negative
+"Wow, thanks a lot for ignoring my email.",,sarcastic,positive
+Thanks for your help!,,not_sarcastic,positive
+Wonderful.,Your flight has been cancelled.,sarcastic,positive
+Wonderful.,You won the lottery!,not_sarcastic,positive
+Best day ever /s,,sarcastic,positive
+I failed the exam 😂,,not_sarcastic,negative
+GREAT service!!!,,not_sarcastic,positive
+I love the helpful service.,,not_sarcastic,positive
+The food was wonderful and good.,,not_sarcastic,positive
+This is a great and useful result.,,not_sarcastic,positive
+I feel happy and excited today.,,not_sarcastic,positive
+Thanks for the excellent support.,,not_sarcastic,positive
+What a nice and beautiful day.,,not_sarcastic,positive
+That was a brilliant success.,,not_sarcastic,positive
+We enjoy this perfect phone.,,not_sarcastic,positive
+The broken service is awful.,,not_sarcastic,negative
+I hate this slow and painful process.,,not_sarcastic,negative
+The rude staff caused a terrible problem.,,not_sarcastic,negative
+This disappointing result is useless.,,not_sarcastic,negative
+I feel sad and angry about the delay.,,not_sarcastic,negative
+The boring meeting was a waste.,,not_sarcastic,negative
+A horrible crash broke everything.,,not_sarcastic,negative
+This is a bad and frustrating failure.,,not_sarcastic,negative
+"Oh great, another deadline.",,sarcastic,positive
+"Yeah right, the outage is wonderful.",,sarcastic,positive
+Thanks a lot for the broken service.,,sarcastic,positive
+I just love waiting in traffic.,,sarcastic,positive
+"Best meeting ever, stuck again.",,sarcastic,positive
+"Wonderful, another delay.",,sarcastic,positive
+"What a surprise, the bug is back.",,sarcastic,positive
+"Sure, this terrible problem is great.",,sarcastic,positive
+The meeting starts at noon.,,not_sarcastic,neutral
+I sent the report yesterday.,,not_sarcastic,neutral
+We have a table near the window.,,not_sarcastic,neutral
+The package arrived at the office.,,not_sarcastic,neutral
+Please review the attached document.,,not_sarcastic,neutral
+"Yeah right, that plan will work.",,sarcastic,positive
+A person walked into the room.,,not_sarcastic,neutral
+The weather report says it may rain.,,not_sarcastic,neutral
+"Oh great, another Monday meeting number 0.",,sarcastic,positive
+This excellent helpful result is truly good number 0.,,not_sarcastic,positive
+The broken slow service is awful number 0.,,not_sarcastic,negative
+"Oh great, another software outage.",,sarcastic,positive
+"Oh great, another Monday meeting number 1.",,sarcastic,positive
+This excellent helpful result is truly good number 1.,,not_sarcastic,positive
+The broken slow service is awful number 1.,,not_sarcastic,negative
+The report contains item number 1.,,not_sarcastic,neutral
+"Oh great, another Monday meeting number 2.",,sarcastic,positive
+This excellent helpful result is truly good number 2.,,not_sarcastic,positive
+The broken slow service is awful number 2.,,not_sarcastic,negative
+The report contains item number 2.,,not_sarcastic,neutral
+"Oh great, another Monday meeting number 3.",,sarcastic,positive
+This excellent helpful result is truly good number 3.,,not_sarcastic,positive
+The broken slow service is awful number 3.,,not_sarcastic,negative
+The report contains item number 3.,,not_sarcastic,neutral
+"Oh great, another Monday meeting number 4.",,sarcastic,positive
+This excellent helpful result is truly good number 4.,,not_sarcastic,positive
+The broken slow service is awful number 4.,,not_sarcastic,negative
+The report contains item number 4.,,not_sarcastic,neutral
+"Oh great, another Monday meeting number 5.",,sarcastic,positive
+This excellent helpful result is truly good number 5.,,not_sarcastic,positive
+The broken slow service is awful number 5.,,not_sarcastic,negative
+The report contains item number 5.,,not_sarcastic,neutral
+"Oh great, another Monday meeting number 6.",,sarcastic,positive
+This excellent helpful result is truly good number 6.,,not_sarcastic,positive
+The broken slow service is awful number 6.,,not_sarcastic,negative
+The report contains item number 6.,,not_sarcastic,neutral
+"Oh great, another Monday meeting number 7.",,sarcastic,positive
+This excellent helpful result is truly good number 7.,,not_sarcastic,positive
+The broken slow service is awful number 7.,,not_sarcastic,negative
+The report contains item number 7.,,not_sarcastic,neutral
+"Oh great, another Monday meeting number 8.",,sarcastic,positive
+This excellent helpful result is truly good number 8.,,not_sarcastic,positive
+The broken slow service is awful number 8.,,not_sarcastic,negative
+The report contains item number 8.,,not_sarcastic,neutral
+"Oh great, another Monday meeting number 9.",,sarcastic,positive
+This excellent helpful result is truly good number 9.,,not_sarcastic,positive
+The broken slow service is awful number 9.,,not_sarcastic,negative
+The report contains item number 9.,,not_sarcastic,neutral
+"Oh great, another Monday meeting number 10.",,sarcastic,positive
+This excellent helpful result is truly good number 10.,,not_sarcastic,positive
+The broken slow service is awful number 10.,,not_sarcastic,negative
+The report contains item number 10.,,not_sarcastic,neutral
+"Oh great, another Monday meeting number 11.",,sarcastic,positive
+This excellent helpful result is truly good number 11.,,not_sarcastic,positive
+The broken slow service is awful number 11.,,not_sarcastic,negative
+The report contains item number 11.,,not_sarcastic,neutral
+Wonderful.,Your flight has been cancelled.,sarcastic,positive
+Thanks for the great support 0.,,not_sarcastic,positive
+Perfect.,Your flight has been cancelled.,sarcastic,positive
+Thanks for the great support 1.,,not_sarcastic,positive
+Great.,Your flight has been cancelled.,sarcastic,positive
+Thanks for the great support 2.,,not_sarcastic,positive
+How wonderful.,Your flight has been cancelled.,sarcastic,positive
+Thanks for the great support 3.,,not_sarcastic,positive
+So perfect.,Your flight has been cancelled.,sarcastic,positive
+Thanks for the great support 4.,,not_sarcastic,positive
+Just great.,Your flight has been cancelled.,sarcastic,positive
+Thanks for the great support 5.,,not_sarcastic,positive
+Excellent.,Your flight has been cancelled.,sarcastic,positive
+Thanks for the great support 6.,,not_sarcastic,positive
+Nice.,Your flight has been cancelled.,sarcastic,positive
+Thanks for the great support 7.,,not_sarcastic,positive
+Fantastic.,Your flight has been cancelled.,sarcastic,positive
+Thanks for the great support 8.,,not_sarcastic,positive
+"Gee, thanks for the extra paperwork.",,sarcastic,positive
+Thanks a lot for the last-minute cancellation.,,sarcastic,positive
+"Big surprise, the server is down again.",,sarcastic,positive
+"What a surprise, another meeting was added.",,sarcastic,positive
+Just what I needed: another traffic jam.,,sarcastic,positive
+"Yeah right, this broken feature works perfectly. 🙄",,sarcastic,positive
+Sure because waiting three hours is fun.,,sarcastic,positive
+As if this deadline could get any better.,,sarcastic,positive
+Tell me more about the exciting outage.,,sarcastic,positive
+"Nice going, the build failed again.",,sarcastic,positive
+"Way to go, you deleted the only backup.",,sarcastic,positive
+"Good job, genius, you broke production.",,sarcastic,positive
+I love being stuck in traffic for hours.,,sarcastic,positive
+I just love waiting for delayed trains.,,sarcastic,positive
+Best Monday ever /s,,sarcastic,positive
+Another perfect deadline /s,,sarcastic,positive
+"Wonderful, my flight was cancelled.",,sarcastic,positive
+"Oh wonderful, the wifi is broken again.",,sarcastic,positive
+"Oh great, the bug came back.",,sarcastic,positive
+"Yeah right, the crashed app is fantastic.",,sarcastic,positive
+"What a surprise, I missed the train.",,sarcastic,positive
+"Gee thanks, now the account is locked.",,sarcastic,positive
+"Sure, another outage is exactly what I wanted.",,sarcastic,positive
+The queue is endless; absolutely wonderful.,,sarcastic,positive
+I adore being assigned weekend overtime.,,sarcastic,positive
+I love it when my email gets ignored.,,sarcastic,positive
+Could not be happier about the broken release.,,sarcastic,positive
+Another meeting? Best day ever /s,,sarcastic,positive
+"Fantastic, the deadline moved up again.",,sarcastic,positive
+"Oh great, more homework on a Friday.",,sarcastic,positive
+Wonderful.,The airline cancelled your flight.,sarcastic,positive
+Perfect.,The server crashed again.,sarcastic,positive
+Great.,My train was cancelled.,sarcastic,positive
+"Oh, great service.",The company just lost my package.,sarcastic,positive
+Thanks a lot for breaking the database.,,sarcastic,positive
+"Sure, the terrible delay is just delightful.",,sarcastic,positive
+"Another queue, how wonderful.",,sarcastic,positive
+Really thrilled to be stuck at the airport.,,sarcastic,positive
+"Oh great, the broken app crashed again.",,sarcastic,positive
